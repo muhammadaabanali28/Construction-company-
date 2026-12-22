@@ -1,0 +1,56 @@
+[
+  {
+    "id": "proj-1",
+    "image": "/projects/previous-projects.webp",
+    "title": "Residential & Grey Structure Execution",
+    "titleUr": "رہائشی اور گرے اسٹرکچر تعمیرات",
+    "area": "Scheme 33, Karachi",
+    "areaUr": "اسکیم 33، کراچی",
+    "type": "Homes"
+  },
+  {
+    "id": "proj-2",
+    "image": "/projects/previous-2.webp",
+    "title": "Commercial & Civil Engineering Works",
+    "titleUr": "کمرشل اور سول انجینئرنگ ورکس",
+    "area": "Gulshan-e-Iqbal & PECHS, Karachi",
+    "areaUr": "گلشن اقبال اور پی ای سی ایچ ایس، کراچی",
+    "type": "Commercial"
+  },
+  {
+    "id": "proj-3",
+    "image": "/projects/previous.webp",
+    "title": "Turnkey Residential Build",
+    "titleUr": "مکمل ٹرن کی رہائشی تعمیر",
+    "area": "Scheme 33, Karachi",
+    "areaUr": "اسکیم 33، کراچی",
+    "type": "Homes"
+  },
+  {
+    "id": "proj-4",
+    "image": "/projects/image.webp",
+    "title": "Structural Framing & RCC Work",
+    "titleUr": "اسٹرکچرل فریم اور آر سی سی ورک",
+    "area": "Karachi",
+    "areaUr": "کراچی",
+    "type": "Homes"
+  },
+  {
+    "id": "proj-5",
+    "image": "/projects/image-copy.webp",
+    "title": "Modern Elevation & Finishing",
+    "titleUr": "جدید ایلیویشن اور فنشنگ",
+    "area": "Gulshan-e-Iqbal, Karachi",
+    "areaUr": "گلشن اقبال، کراچی",
+    "type": "Homes"
+  },
+  {
+    "id": "proj-6",
+    "image": "/projects/image-copy-2.webp",
+    "title": "Commercial Project Execution",
+    "titleUr": "کمرشل پروجیکٹ کی تعمیر",
+    "area": "PECHS, Karachi",
+    "areaUr": "پی ای سی ایچ ایس، کراچی",
+    "type": "Commercial"
+  }
+]
